@@ -1,0 +1,47 @@
+import { createI18n } from 'vue-i18n'
+
+const messages = {
+  zh: {
+    appName: '周公解梦',
+    history: '历史',
+    close: '关闭',
+    title: '说说昨夜的梦',
+    subtitle: '输入梦见的人、地点、事件和醒来后的感受，获得一份温和的民俗解读。',
+    label: '描述你的梦',
+    placeholder: '例如：我梦见自己在一条很长的河边走，天快亮了，心里有点着急……',
+    submit: '开始解梦',
+    loading: '解读中',
+    boundary: '解读仅供文化娱乐与自我反思参考，不作为现实决策依据。',
+    shortInput: '再补充一点梦境细节，会更容易解读。',
+    longInput: '内容较长，可适当保留关键情节。',
+    examples: '梦境示例',
+    exampleFilled: '已填入示例，可继续修改。',
+    readyHint: '已输入 {count} 字',
+    emptyHint: '至少输入 8 个字',
+    completeTitle: '解读完成',
+    completeDesc: '以下内容适合参考和自我整理。',
+    yourDream: '你的梦',
+    expand: '展开',
+    collapse: '收起',
+    copy: '复制',
+    copyResult: '复制结果',
+    copied: '已复制',
+    copyFailed: '复制失败，请手动选择文本。',
+    regenerate: '重新解读',
+    edit: '返回编辑',
+    retry: '重试',
+    recent: '最近解梦',
+    noHistory: '当前会话还没有解梦记录。',
+    loadingTitle: '正在梳理梦里的线索',
+    loadingDesc: '系统会先提取梦境意象，再整理传统寓意和现实启发。',
+    errorTitle: '暂时无法完成解读',
+    fallbackTitle: '本地兜底参考',
+  },
+}
+
+export const i18n = createI18n({
+  legacy: false,
+  locale: 'zh',
+  fallbackLocale: 'zh',
+  messages,
+})
